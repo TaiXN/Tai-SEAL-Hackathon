@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Dữ liệu chạy thật (DB, log) – không đưa lên git
+engine/data/
+engine/logs/
+*.db
+*.db-wal
+*.db-shm
+
+# File tạm của Word
+~$*
+
+.env
