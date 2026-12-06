@@ -1,3 +1,7 @@
 * text=auto eol=lf
 *.docx binary
+*.xlsx binary
+*.xlsm binary
 *.db binary
+*.cmd text eol=crlf
+*.bat text eol=crlf
